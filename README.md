@@ -1,6 +1,26 @@
-#Server MOnitoring tool
+# Server Monitor Tool
 
-A python script that reads a log file, counts errors by type, and writes a summary report 
---triggered by a Bash wrapper script.Everything tracked in git and pushed to Github with a Proper README.
+A lightweight server log analysis tool built with Python and Bash.
+Reads a log file, counts errors by severity level, and generates
+a summary report automatically.
 
-Skills used : Python file handling - loops and funcitons - dictionaries - bash scripting - git commands
+## Skills demonstrated
+- Python file handling, dictionaries, loops, functions
+- Bash scripting and automation
+- Git version control workflow
+
+## How to run
+1. Add your log file as `app.log` in the project folder
+2. Run the bash wrapper:
+   chmod +x run_monitor.sh
+   ./run_monitor.sh
+3. Check `report.txt` for the analysis output
+
+## Sample output
+==== Log Analysis Report ====
+ERROR: 2
+WARNING: 2
+INFO: 3
+
+## Part of
+AWS Cloud Engineer learning roadmap — Week 3 project
